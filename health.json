@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:46:46.923Z",
-  "runUrl": "https://github.com/Adelekejr/Glassbox/actions/runs/48665434233",
+  "updatedAt": "2026-12-11T23:36:25.313Z",
+  "runUrl": "https://github.com/Adelekejr/Glassbox/actions/runs/48898609409",
   "checks": [
     {
       "id": "audit-votron",
       "name": "Audit ac-sandbox.votron.testnet",
-      "ok": false,
-      "detail": "HTTP 200. history read failed; registration quote was not loaded; code hash was not loaded.",
-      "checkedAt": "2026-12-10T22:44:38.608Z"
+      "ok": true,
+      "detail": "HTTP 200. History loaded. Registration quote and code hash loaded. Full-access key is RISKY.",
+      "checkedAt": "2026-12-11T23:31:58.663Z"
     },
     {
       "id": "audit-ironshield",
       "name": "Audit ironshield.near",
-      "ok": false,
-      "detail": "HTTP 200. history read failed.",
-      "checkedAt": "2026-12-10T22:46:09.475Z"
+      "ok": true,
+      "detail": "HTTP 200. History loaded.",
+      "checkedAt": "2026-12-11T23:35:46.828Z"
     },
     {
       "id": "nearblocks-testnet",
       "name": "NearBlocks testnet receipts",
-      "ok": false,
-      "detail": "HTTP 521. https://api-testnet.nearblocks.io/v3/accounts/ac-sandbox.votron.testnet/receipts?method=register_agent&limit=25",
-      "checkedAt": "2026-12-10T22:46:34.443Z"
+      "ok": true,
+      "detail": "HTTP 200. 25 receipt rows on the first page. https://api-testnet.nearblocks.io/v3/accounts/ac-sandbox.votron.testnet/receipts?method=register_agent&limit=25",
+      "checkedAt": "2026-12-11T23:36:12.093Z"
     },
     {
       "id": "nearblocks-mainnet",
       "name": "NearBlocks mainnet receipts",
-      "ok": false,
-      "detail": "HTTP 521. https://api.nearblocks.io/v3/accounts/ironshield.near/receipts?method=register_agent&limit=25",
-      "checkedAt": "2026-12-10T22:46:46.599Z"
+      "ok": true,
+      "detail": "HTTP 200. 3 receipt rows on the first page. https://api.nearblocks.io/v3/accounts/ironshield.near/receipts?method=register_agent&limit=25",
+      "checkedAt": "2026-12-11T23:36:24.885Z"
     }
   ]
 }
